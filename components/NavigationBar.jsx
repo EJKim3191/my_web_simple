@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LanguageSwitcher } from "./LanguageSwitcher";
 
 const NAV_ITEMS = [
   { label: "About", href: "/about" },
@@ -27,6 +28,7 @@ export default function NavigationBar({
             </Link>
           ))}
         </div>
+        <LanguageSwitcher />
       </nav>
     </header>
   );

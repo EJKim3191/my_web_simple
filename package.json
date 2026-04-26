@@ -10,9 +10,11 @@
   },
   "dependencies": {
     "@notionhq/client": "^5.20.0",
+    "i18next": "^26.0.8",
     "ky": "^2.0.2",
     "lqip-modern": "^2.2.1",
     "next": "16.2.4",
+    "next-i18next": "^16.0.5",
     "notion-client": "^7.10.0",
     "notion-compat": "^7.10.0",
     "notion-types": "^7.10.0",
@@ -21,6 +23,7 @@
     "p-memoize": "^8.0.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "react-i18next": "^17.0.4",
     "react-notion-x": "^7.10.0",
     "unionize": "3.1.0"
   },

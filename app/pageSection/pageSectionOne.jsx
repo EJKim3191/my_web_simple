@@ -1,4 +1,7 @@
-export default function PageSectionOne() {
+import { getT } from "next-i18next/server";
+
+export default async function PageSectionOne() {
+  const { t } = await getT("main");
   return (
     <section className="mx-auto flex min-h-[calc(85svh-72px)] w-full max-w-6xl flex-col items-center justify-center gap-10 px-6 py-12 md:flex-row md:gap-14">
       <div className="w-full md:w-1/2">
@@ -6,7 +9,7 @@ export default function PageSectionOne() {
           Portfolio · Frontend / Full-stack
         </p>
         <h1 className="mt-4 text-balance text-4xl font-semibold tracking-tight md:text-5xl">
-          Andy Kim
+          {t("name")}
         </h1>
         <p className="mt-4 max-w-xl text-pretty text-base leading-relaxed text-foreground/75 md:text-lg">
           사용자 경험을 최우선으로 생각하며, 깔끔한 UI와 견고한 구조를
