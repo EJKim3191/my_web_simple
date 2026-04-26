@@ -1,0 +1,101 @@
+.card {
+  display: block;
+  overflow: hidden;
+  border-radius: 1.5rem; /* rounded-3xl */
+  border: 1px solid color-mix(in srgb, var(--foreground) 10%, transparent);
+  background: color-mix(in srgb, var(--background) 60%, transparent);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+
+.card:hover {
+  border-color: color-mix(in srgb, var(--foreground) 20%, transparent);
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--foreground) 5%, transparent),
+    transparent
+  );
+}
+
+.image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.card:hover .image {
+  transform: scale(1.02);
+}
+
+.placeholderWrap {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem; /* p-8 */
+}
+
+.placeholder {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 1rem; /* rounded-2xl */
+  border: 1px solid color-mix(in srgb, var(--foreground) 10%, transparent);
+  background: color-mix(in srgb, var(--background) 70%, transparent);
+  padding: 1.5rem; /* p-6 */
+}
+
+.phLine1 {
+  height: 0.5rem; /* h-2 */
+  width: 4rem; /* w-16 */
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--foreground) 15%, transparent);
+}
+
+.phLine2 {
+  margin-top: 1rem; /* mt-4 */
+  height: 0.5rem;
+  width: 8rem; /* w-32 */
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.phLine3 {
+  margin-top: 0.5rem; /* mt-2 */
+  height: 0.5rem;
+  width: 6rem; /* w-24 */
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.content {
+  padding: 1.25rem; /* p-5 */
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.keywords {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--foreground) 70%, transparent);
+}
+
+.keywordsEmpty {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--foreground) 60%, transparent);
+}
