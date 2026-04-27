@@ -1,0 +1,40 @@
+{
+  "experience": {
+    "header": {
+      "kicker": "타임라인",
+      "title": "경험",
+      "subtitle": "제가 맡았던 역할과 프로젝트, 그리고 만들어낸 결과를 간단히 정리했습니다."
+    },
+    "timeline": {
+      "ariaLabel": "경험 타임라인",
+      "rakuten": {
+        "period": "2022.08 - 2024.08",
+        "title": "프론트엔드 엔지니어 / 라쿠텐 심포니 코리아",
+        "subtitle": "팀 · Rakuten Drive / Send Anywhere",
+        "highlights": {
+          "frontendMaintenance": "Rakuten Drive 및 Send Anywhere 애플리케이션의 프론트엔드를 개발하고 유지보수했습니다.",
+          "multiPlatform": "웹, 데스크톱, 크롬 확장 프로그램 등 멀티 플랫폼 환경에서 개발했습니다."
+        }
+      },
+      "ssafy": {
+        "period": "2021.07 — 2022.07",
+        "title": "부트캠프 수료 / SSAFY(삼성 청년 SW 아카데미)",
+        "subtitle": "FE/BE, Java 및 알고리즘",
+        "highlights": {
+          "fullStackBootcamp": "프론트엔드와 백엔드를 아우르는 풀스택 개발 중심의 6개월 부트캠프 과정을 수료했습니다.",
+          "builtProjects": "제안서, PRD, API 명세부터 React 애플리케이션까지 3개의 프로젝트를 처음부터 구축했습니다.",
+          "deployedTeam": "6인 팀(BE/FE)과 함께 실제 제품처럼 3개의 프로젝트를 배포했습니다."
+        }
+      },
+      "kwangwoon": {
+        "period": "2015.03 - 2021.02",
+        "title": "광운대학교 / 소프트웨어공학",
+        "subtitle": "학사",
+        "highlights": {
+          "languages": "Java, Python, C++ 관련 학습 및 개발 경험이 있습니다.",
+          "mlProject": "음성 인식을 주제로 AI & 머신러닝 졸업 프로젝트를 수행했습니다."
+        }
+      }
+    }
+  }
+}

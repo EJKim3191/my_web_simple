@@ -8,6 +8,7 @@ export default function Thumbnail({
   imageSrc,
   imageAlt = "",
   number = 1,
+  emptyKeywordsLabel = "Short keywords go here.",
 }) {
   return (
     <Link href={`/projects/${number}`} className={styles.card}>
@@ -34,7 +35,7 @@ export default function Thumbnail({
         {keywords?.length ? (
           <p className={styles.keywords}>{keywords.join(" · ")}</p>
         ) : (
-          <p className={styles.keywordsEmpty}>Short keywords go here.</p>
+          <p className={styles.keywordsEmpty}>{emptyKeywordsLabel}</p>
         )}
       </div>
     </Link>

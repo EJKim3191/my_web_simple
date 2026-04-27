@@ -1,0 +1,29 @@
+{
+  "contact": {
+    "header": {
+      "kicker": "Contact",
+      "title": "Let’s talk",
+      "subtitle": "If you’d like to collaborate, chat about a role, or just say hi, the easiest way is email."
+    },
+    "section": {
+      "primary": {
+        "title": "Reach out",
+        "body": "I’m happy to connect about product-focused frontend work, UX engineering, or full-stack projects."
+      }
+    },
+    "links": {
+      "email": {
+        "label": "Email",
+        "href": "mailto:hello@example.com"
+      },
+      "github": {
+        "label": "GitHub",
+        "href": "https://github.com/"
+      },
+      "linkedin": {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/"
+      }
+    }
+  }
+}

@@ -1,73 +1,80 @@
+import { getT } from "next-i18next/server";
 import Thumbnail from "./thumbnail/Thumbnail";
 import styles from "./page.module.css";
 
 const PROJECTS = [
   {
     href: "/projects",
-    title: "Portfolio Site",
-    keywords: ["Next.js", "Tailwind", "Design system"],
+    titleKey: "projects.items.portfolio.title",
+    keywordKeys: [
+      "projects.items.portfolio.keywords.nextjs",
+      "projects.items.portfolio.keywords.tailwind",
+      "projects.items.portfolio.keywords.designSystem",
+    ],
     imageSrc: "/hero-illustration.svg",
-    imageAlt: "Portfolio preview",
+    imageAltKey: "projects.items.portfolio.imageAlt",
     number: "3495feab3bfa80f7bf4ae85d64eccd96",
-    onClick: () => {
-      router.push(`/projects/${number}`);
-    },
   },
   {
     href: "/projects",
-    title: "Analytics Dashboard",
-    keywords: ["React", "Charts", "GA4"],
+    titleKey: "projects.items.analytics.title",
+    keywordKeys: [
+      "projects.items.analytics.keywords.react",
+      "projects.items.analytics.keywords.charts",
+      "projects.items.analytics.keywords.ga4",
+    ],
     imageSrc: "/window.svg",
-    imageAlt: "Dashboard preview",
+    imageAltKey: "projects.items.analytics.imageAlt",
     number: "a495bbdede03465190c37c48c049e11c",
-    onClick: () => {
-      router.push(`/projects/${number}`);
-    },
   },
   {
     href: "/projects",
-    title: "Internal Tooling",
-    keywords: ["Storybook", "UI tooling", "DX"],
+    titleKey: "projects.items.tooling.title",
+    keywordKeys: [
+      "projects.items.tooling.keywords.storybook",
+      "projects.items.tooling.keywords.uiTooling",
+      "projects.items.tooling.keywords.dx",
+    ],
     imageSrc: "/file.svg",
-    imageAlt: "Tooling preview",
+    imageAltKey: "projects.items.tooling.imageAlt",
     number: "6585a568b98a470494021bc10631b83e",
-    onClick: () => {
-      router.push(`/projects/${number}`);
-    },
   },
   {
     href: "/projects",
-    title: "Project (Placeholder)",
-    keywords: ["Keyword 1", "Keyword 2"],
+    titleKey: "projects.items.placeholder.title",
+    keywordKeys: [
+      "projects.items.placeholder.keywords.keyword1",
+      "projects.items.placeholder.keywords.keyword2",
+    ],
     number: 4,
-    onClick: () => {
-      router.push(`/projects/${number}`);
-    },
   },
 ];
 
-export default function ProjectsPage() {
+export default async function ProjectsPage() {
+  const { t } = await getT("projects");
+
   return (
     <article className={styles.page}>
       <header className={styles.header}>
-        <p className={styles.kicker}>Portfolio</p>
-        <h1 className={styles.title}>Projects</h1>
+        <p className={styles.kicker}>{t("projects.header.kicker")}</p>
+        <h1 className={styles.title}>{t("projects.header.title")}</h1>
         <p className={styles.subtitle}>
-          Selected work—focused on outcomes, craft, and practical engineering.
+          {t("projects.header.subtitle")}
         </p>
       </header>
 
-      <section aria-label="Project thumbnails">
+      <section aria-label={t("projects.thumbnails.ariaLabel")}>
         <div className={styles.grid}>
           {PROJECTS.map((p) => (
             <Thumbnail
-              key={p.title}
+              key={p.titleKey}
               href={p.href}
-              title={p.title}
-              keywords={p.keywords}
+              title={t(p.titleKey)}
+              keywords={p.keywordKeys?.map((k) => t(k))}
               imageSrc={p.imageSrc}
-              imageAlt={p.imageAlt}
+              imageAlt={t(p.imageAltKey)}
               number={p.number}
+              emptyKeywordsLabel={t("projects.thumbnail.emptyKeywords")}
             />
           ))}
         </div>

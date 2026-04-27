@@ -1,4 +1,45 @@
 {
   "name": "Yungju Kim",
-  "description": "Home description"
+  "home": {
+    "section1": {
+      "kicker": "Portfolio · Frontend / UX Engineer",
+      "intro": "I prioritize user experience and enjoy building clean UIs with solid architecture. I polish the small details to create products that feel naturally effortless to use.",
+      "cta": {
+        "about": "About",
+        "projects": "Projects",
+        "contact": "Contact →"
+      },
+      "heroImageAlt": "Portfolio illustration"
+    },
+    "section2": {
+      "title": "What I Do",
+      "subtitle": "I collaborate with teammates from Design to Product Managers to deliver the best product—from HOW to WHY.",
+      "items": {
+        "ux": {
+          "title": "UX Feasibility & Consistency",
+          "description": "I implement components quickly while preserving design intent and ensuring reusability."
+        },
+        "productThinking": {
+          "title": "Product Thinking",
+          "description": "I define problems, form hypotheses, and prioritize from a user-first perspective."
+        },
+        "experienceOptimization": {
+          "title": "Experience Optimization",
+          "description": "From legacy code to modern architecture, I improve performance and overall user experience."
+        },
+        "collaboration": {
+          "title": "Collaboration",
+          "description": "I work closely with designers and product managers to deliver the best product—from HOW to WHY."
+        },
+        "productAnalytics": {
+          "title": "Product Analytics & Agile Collaboration",
+          "description": "From GA4 to SQL, and from Jira/Confluence to Slack, I use data and tools to track and improve product performance."
+        },
+        "lifecycleOwnership": {
+          "title": "Responsibility for Product Lifecycle",
+          "description": "I manage end-to-end product lifecycles for desktop applications, ensuring smooth deployments and operational stability through proactive issue management."
+        }
+      }
+    }
+  }
 }

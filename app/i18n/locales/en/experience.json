@@ -1,0 +1,40 @@
+{
+  "experience": {
+    "header": {
+      "kicker": "Timeline",
+      "title": "Experience",
+      "subtitle": "A quick overview of roles, projects, and the outcomes I helped deliver."
+    },
+    "timeline": {
+      "ariaLabel": "Experience timeline",
+      "rakuten": {
+        "period": "2022.08 - 2024.08",
+        "title": "Frontend Engineer / Rakuten Symphony Korea",
+        "subtitle": "Team · Rakuten Drive / Send Anywhere",
+        "highlights": {
+          "frontendMaintenance": "Developed and maintained the frontend of the Rakuten Drive and Send Anywhere applications.",
+          "multiPlatform": "Developed for multiple platforms including web, desktop, and Chrome extensions."
+        }
+      },
+      "ssafy": {
+        "period": "2021.07 — 2022.07",
+        "title": "Bootcamp Graduate / SSAFY (Samsung Software Academy for Youth)",
+        "subtitle": "FE/BE, Java and Algorithms",
+        "highlights": {
+          "fullStackBootcamp": "Completed a 6-month bootcamp focused on full-stack development across frontend and backend technologies.",
+          "builtProjects": "Built three projects from scratch—from proposal and PRD to API specifications and React applications.",
+          "deployedTeam": "Deployed three projects like real products with a six-person team (BE/FE)."
+        }
+      },
+      "kwangwoon": {
+        "period": "2015.03 - 2021.02",
+        "title": "Kwangwoon University / Software Engineering",
+        "subtitle": "Bachelor's degree",
+        "highlights": {
+          "languages": "Experience with Java, Python, and C++.",
+          "mlProject": "AI & Machine Learning capstone project on voice recognition."
+        }
+      }
+    }
+  }
+}

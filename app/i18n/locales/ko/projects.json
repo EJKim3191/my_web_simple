@@ -1,0 +1,51 @@
+{
+  "projects": {
+    "header": {
+      "kicker": "포트폴리오",
+      "title": "프로젝트",
+      "subtitle": "결과와 완성도, 그리고 실용적인 엔지니어링에 집중한 작업들입니다."
+    },
+    "thumbnails": {
+      "ariaLabel": "프로젝트 썸네일"
+    },
+    "thumbnail": {
+      "emptyKeywords": "간단한 키워드를 여기에 표시합니다."
+    },
+    "items": {
+      "portfolio": {
+        "title": "포트폴리오 사이트",
+        "keywords": {
+          "nextjs": "Next.js",
+          "tailwind": "Tailwind",
+          "designSystem": "디자인 시스템"
+        },
+        "imageAlt": "포트폴리오 미리보기"
+      },
+      "analytics": {
+        "title": "분석 대시보드",
+        "keywords": {
+          "react": "React",
+          "charts": "차트",
+          "ga4": "GA4"
+        },
+        "imageAlt": "대시보드 미리보기"
+      },
+      "tooling": {
+        "title": "내부 툴링",
+        "keywords": {
+          "storybook": "Storybook",
+          "uiTooling": "UI 툴링",
+          "dx": "DX"
+        },
+        "imageAlt": "툴링 미리보기"
+      },
+      "placeholder": {
+        "title": "프로젝트(플레이스홀더)",
+        "keywords": {
+          "keyword1": "키워드 1",
+          "keyword2": "키워드 2"
+        }
+      }
+    }
+  }
+}

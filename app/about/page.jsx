@@ -1,70 +1,66 @@
+import { getT } from "next-i18next/server";
+
 const SECTIONS = [
   {
     id: "about",
-    eyebrow: "About",
-    title: "A Software Engineer who builds with a Product Mindset.",
-    body: `With two years of experience managing the full lifecycle of six different products, including desktop and web applications, I focus on more than just writing code. I strive to bridge the gap between technical feasibility and user value.
-
-My background allows me to translate complex system architectures into seamless user experiences—ensuring that every feature serves a clear purpose and every line of code solves a real-world problem.`,
-    image: { src: "/hero-illustration.svg", alt: "Abstract hero illustration" },
+    eyebrowKey: "about.sections.about.eyebrow",
+    titleKey: "about.sections.about.title",
+    bodyKey: "about.sections.about.body",
+    image: { src: "/hero-illustration.svg", altKey: "about.sections.about.imageAlt" },
   },
   {
     id: "background",
-    eyebrow: "Background",
-    title: "Technical discipline, global empathy.",
-    body: `I am a builder who thrives at the intersection of diverse perspectives and technical precision. My background is rooted in rigorous software engineering training at SSAFY, complemented by a unique global worldview shaped by traveling to 40 different countries.
-
-This blend of technical discipline and cultural adaptability allows me to approach product challenges with empathy and analytical rigor.`,
-    image: { src: "/window.svg", alt: "Window illustration" },
+    eyebrowKey: "about.sections.background.eyebrow",
+    titleKey: "about.sections.background.title",
+    bodyKey: "about.sections.background.body",
+    image: { src: "/window.svg", altKey: "about.sections.background.imageAlt" },
   },
   {
     id: "interests",
-    eyebrow: "Interests",
-    title: "Curiosity that compounds over time.",
-    body: `Having traveled to 40 different countries, I view travel as a vital process of expanding my intellectual landscape. I believe that a deep understanding of diverse cultures and environments is essential for building logical, inclusive products.
-
-For me, exploring the world is about more than just seeing new places; it is about gathering the contextual knowledge required to empathize with various user behaviors and solve complex problems with a well-rounded perspective.`,
-    image: { src: "/file.svg", alt: "Document illustration" },
+    eyebrowKey: "about.sections.interests.eyebrow",
+    titleKey: "about.sections.interests.title",
+    bodyKey: "about.sections.interests.body",
+    image: { src: "/file.svg", altKey: "about.sections.interests.imageAlt" },
   },
   {
     id: "skills",
-    eyebrow: "Skills",
-    title: "Tools I use to ship.",
+    eyebrowKey: "about.sections.skills.eyebrow",
+    titleKey: "about.sections.skills.title",
     lists: [
       {
-        title: "Frontend Engineering",
+        titleKey: "about.sections.skills.lists.frontend.title",
         items: [
-          "Core: HTML, CSS, JavaScript, TypeScript",
-          "Frameworks/Libraries: React, Vue, Next.js, Vue.CLI",
-          "State Management: React-Redux toolkit, Vuex",
-          "Styling: Styled-Component, Sass",
-          "UI Tooling: Storybook",
+          "about.sections.skills.lists.frontend.items.core",
+          "about.sections.skills.lists.frontend.items.frameworks",
+          "about.sections.skills.lists.frontend.items.state",
+          "about.sections.skills.lists.frontend.items.styling",
+          "about.sections.skills.lists.frontend.items.uiTooling",
         ],
       },
       {
-        title: "Backend & Intelligence",
+        titleKey: "about.sections.skills.lists.backend.title",
         items: [
-          "Languages & Frameworks: JAVA, Spring Boot, Node.js, Python",
-          "Data Science & ML: R, Tensorflow, Python Matlab library",
+          "about.sections.skills.lists.backend.items.languages",
+          "about.sections.skills.lists.backend.items.data",
         ],
       },
       {
-        title: "Product Management & Collaboration",
+        titleKey: "about.sections.skills.lists.pm.title",
         items: [
-          "Collaboration Tools: Jira, Github Project",
-          "Version Control: Git",
+          "about.sections.skills.lists.pm.items.collaboration",
+          "about.sections.skills.lists.pm.items.versionControl",
         ],
       },
       {
-        title: "Product Analytics",
-        items: ["User Behavior: Google Analytics"],
+        titleKey: "about.sections.skills.lists.analytics.title",
+        items: ["about.sections.skills.lists.analytics.items.userBehavior"],
       },
     ],
     image: undefined,
   },
 ];
 
-function SectionBlock({ section, reverse = false }) {
+function SectionBlock({ section, reverse = false, t }) {
   return (
     <section
       id={section.id}
@@ -78,25 +74,25 @@ function SectionBlock({ section, reverse = false }) {
       >
         <div>
           <p className="text-sm font-medium text-foreground/60">
-            {section.eyebrow}
+            {t(section.eyebrowKey)}
           </p>
           <h2 className="mt-3 text-balance text-2xl font-semibold tracking-tight md:text-3xl">
-            {section.title}
+            {t(section.titleKey)}
           </h2>
 
           {section.lists ? (
             <div className="mt-5 grid gap-5 md:grid-cols-2">
               {section.lists.map((group) => (
                 <div
-                  key={group.title}
+                  key={group.titleKey}
                   className="rounded-2xl border border-foreground/10 p-5"
                 >
-                  <p className="text-sm font-semibold">{group.title}</p>
+                  <p className="text-sm font-semibold">{t(group.titleKey)}</p>
                   <ul className="mt-3 space-y-2 text-sm leading-relaxed text-foreground/75">
                     {group.items.map((item) => (
                       <li key={item} className="flex gap-2">
                         <span className="mt-[0.35rem] h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/25" />
-                        <span>{item}</span>
+                        <span>{t(item)}</span>
                       </li>
                     ))}
                   </ul>
@@ -105,7 +101,9 @@ function SectionBlock({ section, reverse = false }) {
             </div>
           ) : (
             <div className="mt-4 space-y-4 text-pretty text-sm leading-relaxed text-foreground/75 md:text-base">
-              {section.body.split("\n\n").map((p) => (
+              {t(section.bodyKey)
+                .split("\n\n")
+                .map((p) => (
                 <p key={p}>{p}</p>
               ))}
             </div>
@@ -116,7 +114,7 @@ function SectionBlock({ section, reverse = false }) {
             <div className="overflow-hidden rounded-2xl border border-foreground/10 bg-gradient-to-b from-foreground/5 to-transparent p-4">
               <img
                 src={section.image.src}
-                alt={section.image.alt}
+                alt={t(section.image.altKey)}
                 className="h-full w-full object-cover"
               />
             </div>
@@ -127,46 +125,49 @@ function SectionBlock({ section, reverse = false }) {
   );
 }
 
-export default function AboutPage() {
+export default async function AboutPage() {
   const [first, ...rest] = SECTIONS;
+  const { t } = await getT("about");
 
   return (
     <article className="mx-auto w-full max-w-6xl px-6 py-12">
       <header className="mb-10">
-        <p className="text-sm font-medium text-foreground/60">Post</p>
+        <p className="text-sm font-medium text-foreground/60">
+          {t("about.header.kicker")}
+        </p>
         <h1 className="mt-3 text-balance text-4xl font-semibold tracking-tight md:text-5xl">
-          About
+          {t("about.header.title")}
         </h1>
         <p className="mt-4 max-w-3xl text-pretty text-base leading-relaxed text-foreground/75 md:text-lg">
-          A living note about how I think, build, and collaborate—kept concise,
-          updated as I grow.
+          {t("about.header.description")}
         </p>
 
         <div className="mt-6 flex flex-wrap items-center gap-2 text-xs text-foreground/60">
           <span className="rounded-full border border-foreground/10 bg-background/70 px-3 py-1">
-            Updated: 2026
+            {t("about.header.badges.updated")}
           </span>
           <span className="rounded-full border border-foreground/10 bg-background/70 px-3 py-1">
-            Focus: UX · Product · Engineering
+            {t("about.header.badges.focus")}
           </span>
         </div>
       </header>
 
       <div className="grid gap-10 md:grid-cols-[1fr_260px] md:gap-12">
         <div className="space-y-8">
-          <SectionBlock section={first} />
+          <SectionBlock section={first} t={t} />
           {rest.map((section, idx) => (
             <SectionBlock
               key={section.id}
               section={section}
               reverse={idx % 2 === 0}
+              t={t}
             />
           ))}
         </div>
 
         <aside className="md:sticky md:top-24 md:self-start">
           <div className="rounded-2xl border border-foreground/10 bg-background/60 p-5">
-            <p className="text-sm font-semibold">On this page</p>
+            <p className="text-sm font-semibold">{t("about.sidebar.title")}</p>
             <nav className="mt-3 space-y-2 text-sm">
               {SECTIONS.map((s) => (
                 <a
@@ -174,16 +175,17 @@ export default function AboutPage() {
                   href={`#${s.id}`}
                   className="block text-foreground/70 hover:text-foreground"
                 >
-                  {s.eyebrow}
+                  {t(s.eyebrowKey)}
                 </a>
               ))}
             </nav>
 
             <div className="mt-6 rounded-xl border border-foreground/10 bg-gradient-to-b from-foreground/5 to-transparent p-4">
-              <p className="text-xs font-medium text-foreground/60">Note</p>
+              <p className="text-xs font-medium text-foreground/60">
+                {t("about.sidebar.note.kicker")}
+              </p>
               <p className="mt-2 text-sm leading-relaxed text-foreground/75">
-                If you want the short version: I care about clarity, craft, and
-                outcomes.
+                {t("about.sidebar.note.body")}
               </p>
             </div>
           </div>

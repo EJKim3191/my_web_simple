@@ -1,0 +1,76 @@
+{
+  "about": {
+    "header": {
+      "kicker": "Post",
+      "title": "About",
+      "description": "A living note about how I think, build, and collaborate—kept concise, updated as I grow.",
+      "badges": {
+        "updated": "Updated: 2026",
+        "focus": "Focus: UX · Product · Engineering"
+      }
+    },
+    "sidebar": {
+      "title": "On this page",
+      "note": {
+        "kicker": "Note",
+        "body": "If you want the short version: I care about clarity, craft, and outcomes."
+      }
+    },
+    "sections": {
+      "about": {
+        "eyebrow": "About",
+        "title": "A software engineer who builds with a product mindset.",
+        "body": "With two years of experience managing the full lifecycle of six different products, including desktop and web applications, I focus on more than just writing code. I strive to bridge the gap between technical feasibility and user value.\n\nMy background allows me to translate complex system architectures into seamless user experiences—ensuring that every feature serves a clear purpose and every line of code solves a real-world problem.",
+        "imageAlt": "Abstract hero illustration"
+      },
+      "background": {
+        "eyebrow": "Background",
+        "title": "Technical discipline, global empathy.",
+        "body": "I am a builder who thrives at the intersection of diverse perspectives and technical precision. My background is rooted in rigorous software engineering training at SSAFY, complemented by a unique global worldview shaped by traveling to 40 different countries.\n\nThis blend of technical discipline and cultural adaptability allows me to approach product challenges with empathy and analytical rigor.",
+        "imageAlt": "Window illustration"
+      },
+      "interests": {
+        "eyebrow": "Interests",
+        "title": "Curiosity that compounds over time.",
+        "body": "Having traveled to 40 different countries, I view travel as a vital process of expanding my intellectual landscape. I believe that a deep understanding of diverse cultures and environments is essential for building logical, inclusive products.\n\nFor me, exploring the world is about more than just seeing new places; it is about gathering the contextual knowledge required to empathize with various user behaviors and solve complex problems with a well-rounded perspective.",
+        "imageAlt": "Document illustration"
+      },
+      "skills": {
+        "eyebrow": "Skills",
+        "title": "Tools I use to ship.",
+        "lists": {
+          "frontend": {
+            "title": "Frontend Engineering",
+            "items": {
+              "core": "Core: HTML, CSS, JavaScript, TypeScript",
+              "frameworks": "Frameworks/Libraries: React, Vue, Next.js, Vue.CLI",
+              "state": "State Management: React-Redux toolkit, Vuex",
+              "styling": "Styling: Styled-Component, Sass",
+              "uiTooling": "UI Tooling: Storybook"
+            }
+          },
+          "backend": {
+            "title": "Backend & Intelligence",
+            "items": {
+              "languages": "Languages & Frameworks: JAVA, Spring Boot, Node.js, Python",
+              "data": "Data Science & ML: R, Tensorflow, Python Matlab library"
+            }
+          },
+          "pm": {
+            "title": "Product Management & Collaboration",
+            "items": {
+              "collaboration": "Collaboration Tools: Jira, GitHub Projects",
+              "versionControl": "Version Control: Git"
+            }
+          },
+          "analytics": {
+            "title": "Product Analytics",
+            "items": {
+              "userBehavior": "User Behavior: Google Analytics"
+            }
+          }
+        }
+      }
+    }
+  }
+}
