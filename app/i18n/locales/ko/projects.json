@@ -13,31 +13,31 @@
     },
     "items": {
       "portfolio": {
-        "title": "포트폴리오 사이트",
+        "title": "모여라(Moryora)",
         "keywords": {
           "nextjs": "Next.js",
-          "tailwind": "Tailwind",
-          "designSystem": "디자인 시스템"
+          "tailwind": "기획/개발",
+          "designSystem": "1인 팀"
         },
-        "imageAlt": "포트폴리오 미리보기"
+        "imageAlt": "모여라 미리보기"
       },
       "analytics": {
-        "title": "분석 대시보드",
+        "title": "나들서울",
         "keywords": {
           "react": "React",
-          "charts": "차트",
-          "ga4": "GA4"
+          "charts": "기획/개발",
+          "ga4": "6인 팀"
         },
         "imageAlt": "대시보드 미리보기"
       },
       "tooling": {
-        "title": "내부 툴링",
+        "title": "개인 포트폴리오 페이지 v1",
         "keywords": {
-          "storybook": "Storybook",
-          "uiTooling": "UI 툴링",
-          "dx": "DX"
+          "storybook": "React",
+          "uiTooling": "기획/개발",
+          "dx": "1인 팀"
         },
-        "imageAlt": "툴링 미리보기"
+        "imageAlt": "개인 포트폴리오 페이지 v1 미리보기"
       },
       "placeholder": {
         "title": "프로젝트(플레이스홀더)",

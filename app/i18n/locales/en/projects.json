@@ -13,31 +13,31 @@
     },
     "items": {
       "portfolio": {
-        "title": "Portfolio Site",
+        "title": "Moryora",
         "keywords": {
           "nextjs": "Next.js",
-          "tailwind": "Tailwind",
-          "designSystem": "Design system"
+          "tailwind": "Planning/Development",
+          "designSystem": "1-person team"
         },
-        "imageAlt": "Portfolio preview"
+        "imageAlt": "Moryora preview"
       },
       "analytics": {
-        "title": "Analytics Dashboard",
+        "title": "Nadalseoul",
         "keywords": {
           "react": "React",
-          "charts": "Charts",
-          "ga4": "GA4"
+          "charts": "Planning/Development",
+          "ga4": "6-person team"
         },
-        "imageAlt": "Dashboard preview"
+        "imageAlt": "Nadalseoul preview"
       },
       "tooling": {
-        "title": "Internal Tooling",
+        "title": "Personal Portfolio Page v1",
         "keywords": {
-          "storybook": "Storybook",
-          "uiTooling": "UI tooling",
-          "dx": "DX"
+          "storybook": "React",
+          "uiTooling": "Planning/Development",
+          "dx": "1-person team"
         },
-        "imageAlt": "Tooling preview"
+        "imageAlt": "Personal Portfolio Page v1 preview"
       },
       "placeholder": {
         "title": "Project (Placeholder)",

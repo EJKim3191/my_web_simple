@@ -1,18 +1,15 @@
 import { getT } from "next-i18next/server";
-import Image from "next/image";
+import { RotatingBackground } from "@/components/RotatingBackground";
 
 export default async function PageSectionOne() {
   const { t } = await getT("main");
 
   return (
-    <section className="relative mx-auto w-full max-w-6xl overflow-hidden rounded-3xl border border-foreground/10">
-      <Image
-        src="/IMG_2735.jpg"
+    <section className="relative mx-auto my-10 w-full max-w-6xl overflow-hidden rounded-3xl border border-foreground/10">
+      <RotatingBackground
+        images={["/bg/IMG_2735.jpg", "/bg/IMG_8203.jpg", "/bg/IMG_8729.jpg"]}
         alt={t("home.section1.heroImageAlt")}
-        fill
         priority
-        sizes="(max-width: 768px) 100vw, 1152px"
-        className="object-cover"
       />
 
       <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/35 to-transparent md:from-black/60 md:via-black/25" />

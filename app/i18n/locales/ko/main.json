@@ -20,15 +20,15 @@
           "description": "디자인 의도를 지키면서도 재사용 가능한 컴포넌트를 빠르게 구현합니다."
         },
         "productThinking": {
-          "title": "프로덕트 사고",
+          "title": "프로덕트적 사고력",
           "description": "문제를 정의하고 가설을 세운 뒤, 사용자 관점에서 우선순위를 정합니다."
         },
         "experienceOptimization": {
-          "title": "경험 최적화",
+          "title": "사용자 경험 최적화",
           "description": "레거시 코드부터 현대적인 아키텍처까지, 성능과 사용자 경험을 지속적으로 개선합니다."
         },
         "collaboration": {
-          "title": "협업",
+          "title": "유관부서와의 협업",
           "description": "디자이너 및 PM과 긴밀히 협업하며, HOW를 넘어 WHY까지 함께 고민해 최선의 결과를 만듭니다."
         },
         "productAnalytics": {
@@ -37,7 +37,7 @@
         },
         "lifecycleOwnership": {
           "title": "제품 라이프사이클 오너십",
-          "description": "데스크톱 애플리케이션의 기획부터 배포·운영까지 전 과정을 책임지며, 선제적인 이슈 대응으로 안정적인 운영을 보장합니다."
+          "description": "기획부터 배포·운영까지 전 과정을 참여를 지향하며, 선제적인 이슈 대응과 적극적인 참여를 보장합니다."
         }
       }
     }

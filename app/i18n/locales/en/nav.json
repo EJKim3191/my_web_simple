@@ -1,0 +1,9 @@
+{
+  "brandAriaHome": "{{brand}} home",
+  "items": {
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  }
+}

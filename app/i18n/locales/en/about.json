@@ -20,7 +20,7 @@
       "about": {
         "eyebrow": "About",
         "title": "A software engineer who builds with a product mindset.",
-        "body": "With two years of experience managing the full lifecycle of six different products, including desktop and web applications, I focus on more than just writing code. I strive to bridge the gap between technical feasibility and user value.\n\nMy background allows me to translate complex system architectures into seamless user experiences—ensuring that every feature serves a clear purpose and every line of code solves a real-world problem.",
+        "body": "With two years of experience managing six different products, including desktop and web applications, I focus on more than just writing code. I strive to bridge the gap between technical feasibility and user value.\n\nMy background allows me to translate complex system architectures into seamless user experiences—ensuring that every feature serves a clear purpose and every line of code solves a real-world problem.",
         "imageAlt": "Abstract hero illustration"
       },
       "background": {
@@ -37,16 +37,16 @@
       },
       "skills": {
         "eyebrow": "Skills",
-        "title": "Tools I use to ship.",
+        "title": "Tools I use & used to ship.",
         "lists": {
           "frontend": {
             "title": "Frontend Engineering",
             "items": {
-              "core": "Core: HTML, CSS, JavaScript, TypeScript",
-              "frameworks": "Frameworks/Libraries: React, Vue, Next.js, Vue.CLI",
-              "state": "State Management: React-Redux toolkit, Vuex",
-              "styling": "Styling: Styled-Component, Sass",
-              "uiTooling": "UI Tooling: Storybook"
+              "core": "Core: [blue]HTML, CSS, JavaScript[/blue], TypeScript",
+              "frameworks": "Frameworks/Libraries: [blue]React[/blue], Vue, [blue]Next.js[/blue], Vue.CLI",
+              "state": "State Management: [blue]React-Redux toolkit[/blue], Vuex",
+              "styling": "Styling: [blue]Styled-Component[/blue], [blue]Sass[/blue]",
+              "uiTooling": "UI Tooling: [blue]Storybook[/blue]"
             }
           },
           "backend": {
@@ -59,14 +59,14 @@
           "pm": {
             "title": "Product Management & Collaboration",
             "items": {
-              "collaboration": "Collaboration Tools: Jira, GitHub Projects",
-              "versionControl": "Version Control: Git"
+              "collaboration": "Collaboration Tools: [blue]Jira[/blue], [blue]GitHub Projects[/blue]",
+              "versionControl": "Version Control: [blue]Git[/blue]"
             }
           },
           "analytics": {
             "title": "Product Analytics",
             "items": {
-              "userBehavior": "User Behavior: Google Analytics"
+              "userBehavior": "User Behavior: [blue]Google Analytics[/blue]"
             }
           }
         }

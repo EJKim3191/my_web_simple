@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import NavigationBar from "../components/NavigationBar";
+import NavigationBar from "../components/NavigationBar.tsx";
 import Footer from "../components/Footer";
 import {
   initServerI18next,
@@ -10,7 +10,7 @@ import {
   generateI18nStaticParams,
 } from "next-i18next/server";
 import { I18nProvider } from "next-i18next/client";
-import i18nConfig from "../i18n.config";
+import i18nConfig from "@/i18n.config";
 
 initServerI18next(i18nConfig);
 
@@ -29,28 +29,26 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Andy Kim",
-  description: "Andy Kim's Portfolio",
+  title: "Yungju Kim",
+  description: "Yungju Kim's Portfolio",
 };
 
 export default async function RootLayout({
   children,
-  params,
 }: Readonly<{
   children: React.ReactNode;
-  params: Promise<{ lng: string }>;
 }>) {
-  const { lng } = await params;
   const { i18n } = await getT();
+  const lng = i18n.language || i18nConfig.fallbackLng || "en";
   const resources = getResources(i18n);
   return (
     <html
-      lang="en"
+      lang={lng}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <I18nProvider language={lng} resources={resources}>
-          <NavigationBar brand="Andy Kim" />
+          <NavigationBar brand="Yungju Kim" />
           <div className="flex-1">{children}</div>
           <Footer />
         </I18nProvider>

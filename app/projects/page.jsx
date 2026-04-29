@@ -39,15 +39,15 @@ const PROJECTS = [
     imageAltKey: "projects.items.tooling.imageAlt",
     number: "6585a568b98a470494021bc10631b83e",
   },
-  {
-    href: "/projects",
-    titleKey: "projects.items.placeholder.title",
-    keywordKeys: [
-      "projects.items.placeholder.keywords.keyword1",
-      "projects.items.placeholder.keywords.keyword2",
-    ],
-    number: 4,
-  },
+  // {
+  //   href: "/projects",
+  //   titleKey: "projects.items.placeholder.title",
+  //   keywordKeys: [
+  //     "projects.items.placeholder.keywords.keyword1",
+  //     "projects.items.placeholder.keywords.keyword2",
+  //   ],
+  //   number: 4,
+  // },
 ];
 
 export default async function ProjectsPage() {
@@ -58,9 +58,7 @@ export default async function ProjectsPage() {
       <header className={styles.header}>
         <p className={styles.kicker}>{t("projects.header.kicker")}</p>
         <h1 className={styles.title}>{t("projects.header.title")}</h1>
-        <p className={styles.subtitle}>
-          {t("projects.header.subtitle")}
-        </p>
+        <p className={styles.subtitle}>{t("projects.header.subtitle")}</p>
       </header>
 
       <section aria-label={t("projects.thumbnails.ariaLabel")}>

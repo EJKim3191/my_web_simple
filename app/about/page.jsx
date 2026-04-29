@@ -1,4 +1,5 @@
 import { getT } from "next-i18next/server";
+import { parseT } from "@/app/i18n/helpers/markup";
 
 const SECTIONS = [
   {
@@ -6,7 +7,10 @@ const SECTIONS = [
     eyebrowKey: "about.sections.about.eyebrow",
     titleKey: "about.sections.about.title",
     bodyKey: "about.sections.about.body",
-    image: { src: "/hero-illustration.svg", altKey: "about.sections.about.imageAlt" },
+    image: {
+      src: "/hero-illustration.svg",
+      altKey: "about.sections.about.imageAlt",
+    },
   },
   {
     id: "background",
@@ -61,6 +65,7 @@ const SECTIONS = [
 ];
 
 function SectionBlock({ section, reverse = false, t }) {
+  const isSkills = section.id === "skills";
   return (
     <section
       id={section.id}
@@ -68,8 +73,9 @@ function SectionBlock({ section, reverse = false, t }) {
     >
       <div
         className={[
-          "grid items-center gap-8 md:grid-cols-2 md:gap-12",
-          reverse ? "md:[&>div:first-child]:order-2" : "",
+          "grid items-center gap-8 md:gap-12",
+          isSkills ? "md:grid-cols-1" : "md:grid-cols-2",
+          !isSkills && reverse ? "md:[&>div:first-child]:order-2" : "",
         ].join(" ")}
       >
         <div>
@@ -81,31 +87,54 @@ function SectionBlock({ section, reverse = false, t }) {
           </h2>
 
           {section.lists ? (
-            <div className="mt-5 grid gap-5 md:grid-cols-2">
-              {section.lists.map((group) => (
-                <div
-                  key={group.titleKey}
-                  className="rounded-2xl border border-foreground/10 p-5"
-                >
-                  <p className="text-sm font-semibold">{t(group.titleKey)}</p>
-                  <ul className="mt-3 space-y-2 text-sm leading-relaxed text-foreground/75">
-                    {group.items.map((item) => (
-                      <li key={item} className="flex gap-2">
-                        <span className="mt-[0.35rem] h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/25" />
-                        <span>{t(item)}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
+            isSkills ? (
+              <div className="mt-6 grid gap-4">
+                {section.lists.map((group) => (
+                  <div
+                    key={group.titleKey}
+                    className="rounded-2xl border border-foreground/10 bg-gradient-to-b from-foreground/5 to-transparent p-5"
+                  >
+                    <p className="text-sm font-semibold">{t(group.titleKey)}</p>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      {group.items.map((item) => (
+                        <span
+                          key={item}
+                          className="inline-flex items-center rounded-full border border-foreground/10 bg-background/60 px-3 py-1 text-xs font-medium text-foreground/80"
+                        >
+                          {parseT(t(item))}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="mt-5 grid gap-5 md:grid-cols-2">
+                {section.lists.map((group) => (
+                  <div
+                    key={group.titleKey}
+                    className="rounded-2xl border border-foreground/10 p-5"
+                  >
+                    <p className="text-sm font-semibold">{t(group.titleKey)}</p>
+                    <ul className="mt-3 space-y-2 text-sm leading-relaxed text-foreground/75">
+                      {group.items.map((item) => (
+                        <li key={item} className="flex gap-2">
+                          <span className="mt-[0.35rem] h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/25" />
+                          <span>{t(item)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )
           ) : (
             <div className="mt-4 space-y-4 text-pretty text-sm leading-relaxed text-foreground/75 md:text-base">
               {t(section.bodyKey)
                 .split("\n\n")
                 .map((p) => (
-                <p key={p}>{p}</p>
-              ))}
+                  <p key={p}>{p}</p>
+                ))}
             </div>
           )}
         </div>
@@ -180,14 +209,14 @@ export default async function AboutPage() {
               ))}
             </nav>
 
-            <div className="mt-6 rounded-xl border border-foreground/10 bg-gradient-to-b from-foreground/5 to-transparent p-4">
+            {/* <div className="mt-6 rounded-xl border border-foreground/10 bg-gradient-to-b from-foreground/5 to-transparent p-4">
               <p className="text-xs font-medium text-foreground/60">
                 {t("about.sidebar.note.kicker")}
               </p>
               <p className="mt-2 text-sm leading-relaxed text-foreground/75">
                 {t("about.sidebar.note.body")}
               </p>
-            </div>
+            </div> */}
           </div>
         </aside>
       </div>

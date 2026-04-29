@@ -1,0 +1,9 @@
+{
+  "brandAriaHome": "{{brand}} 홈",
+  "items": {
+    "about": "소개",
+    "projects": "프로젝트",
+    "experience": "경력",
+    "contact": "연락"
+  }
+}
