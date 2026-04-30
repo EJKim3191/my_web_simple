@@ -8,7 +8,7 @@ const SECTIONS = [
     titleKey: "about.sections.about.title",
     bodyKey: "about.sections.about.body",
     image: {
-      src: "/hero-illustration.svg",
+      src: "/about/about.png",
       altKey: "about.sections.about.imageAlt",
     },
   },
@@ -17,14 +17,20 @@ const SECTIONS = [
     eyebrowKey: "about.sections.background.eyebrow",
     titleKey: "about.sections.background.title",
     bodyKey: "about.sections.background.body",
-    image: { src: "/window.svg", altKey: "about.sections.background.imageAlt" },
+    image: {
+      src: "/about/background.png",
+      altKey: "about.sections.background.imageAlt",
+    },
   },
   {
     id: "interests",
     eyebrowKey: "about.sections.interests.eyebrow",
     titleKey: "about.sections.interests.title",
     bodyKey: "about.sections.interests.body",
-    image: { src: "/file.svg", altKey: "about.sections.interests.imageAlt" },
+    image: {
+      src: "/about/explore.png",
+      altKey: "about.sections.interests.imageAlt",
+    },
   },
   {
     id: "skills",

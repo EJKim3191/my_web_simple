@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useT } from "next-i18next/client";
 import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import yungju from "@/public/yungju.svg";
+import Image from "next/image";
 
 type NavItem = { label: string; href: string };
 
@@ -15,7 +17,6 @@ export default function NavigationBar({
   items?: NavItem[];
 }) {
   const { t } = useT("nav");
-  const { t: t2 } = useT("main");
   const resolvedItems: NavItem[] = items ?? [
     { label: t("items.about"), href: "/about" },
     { label: t("items.projects"), href: "/projects" },
@@ -32,7 +33,7 @@ export default function NavigationBar({
             aria-label={t("brandAriaHome", { brand })}
             className="text-sm font-semibold tracking-tight text-foreground/90 hover:text-foreground"
           >
-            {brand}
+            <Image src={yungju} alt={brand} width={50} height={50} />
           </Link>
 
           <div className="hidden items-center gap-1 sm:flex">

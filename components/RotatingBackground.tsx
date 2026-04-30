@@ -14,7 +14,7 @@ type RotatingBackgroundProps = {
 export function RotatingBackground({
   images,
   alt,
-  intervalMs = 6000,
+  intervalMs = 4000,
   fadeMs = 1200,
   priority = false,
 }: RotatingBackgroundProps) {

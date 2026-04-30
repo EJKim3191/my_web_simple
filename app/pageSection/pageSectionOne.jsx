@@ -7,7 +7,13 @@ export default async function PageSectionOne() {
   return (
     <section className="relative mx-auto my-10 w-full max-w-6xl overflow-hidden rounded-3xl border border-foreground/10">
       <RotatingBackground
-        images={["/bg/IMG_2735.jpg", "/bg/IMG_8203.jpg", "/bg/IMG_8729.jpg"]}
+        images={[
+          "/bg/IMG_2735.jpg",
+          "/bg/IMG_8203.jpg",
+          "/bg/IMG_8729.jpg",
+          "/bg/IMG_5851.jpg",
+          "/bg/IMG_6600.jpg",
+        ]}
         alt={t("home.section1.heroImageAlt")}
         priority
       />

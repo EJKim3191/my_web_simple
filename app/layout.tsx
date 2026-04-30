@@ -31,6 +31,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Yungju Kim",
   description: "Yungju Kim's Portfolio",
+  icons: {
+    icon: "/yungju.svg",
+  },
 };
 
 export default async function RootLayout({
@@ -38,9 +41,9 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const { i18n } = await getT();
+  const { i18n } = await getT(["nav", "navbar"]);
   const lng = i18n.language || i18nConfig.fallbackLng || "en";
-  const resources = getResources(i18n);
+  const resources = getResources(i18n, ["nav", "navbar"]);
   return (
     <html
       lang={lng}

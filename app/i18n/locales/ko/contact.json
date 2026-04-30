@@ -2,27 +2,27 @@
   "contact": {
     "header": {
       "kicker": "연락처",
-      "title": "대화해요",
-      "subtitle": "협업 제안, 채용 관련 이야기, 혹은 가벼운 인사도 좋아요. 가장 쉬운 방법은 이메일입니다."
+      "title": "언제든, 어떠한 이야기든 좋아요",
+      "subtitle": "협업 제안, 채용 관련 이야기, 혹은 가벼운 인사도 좋아요."
     },
     "section": {
       "primary": {
         "title": "연락하기",
-        "body": "프로덕트 중심의 프론트엔드, UX 엔지니어링, 또는 풀스택 프로젝트에 대해 편하게 이야기 나눌 수 있어요."
+        "body": "프로덕트 중심의 프론트엔드, UX 엔지니어링, 프로젝트 관리에 대해 편하게 이야기 나눌 수 있어요."
       }
     },
     "links": {
       "email": {
         "label": "이메일",
-        "href": "mailto:hello@example.com"
+        "href": "mailto:dmdwn3979@gmail.com"
       },
       "github": {
         "label": "깃허브",
-        "href": "https://github.com/"
+        "href": "https://github.com/EJKim3191"
       },
       "linkedin": {
         "label": "링크드인",
-        "href": "https://www.linkedin.com/"
+        "href": "https://www.linkedin.com/in/yungju95"
       }
     }
   }

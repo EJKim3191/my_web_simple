@@ -13,7 +13,7 @@ async function ProjectPage({ params }) {
       src={`https://andykim3191.notion.site/ebd//${pageId}`}
       width="100%"
       height="800"
-      allowfullscreen
+      allowFullScreen
     />
   );
 }
